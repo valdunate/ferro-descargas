@@ -1,11 +1,11 @@
 {
-  "versionCode": 8,
-  "versionName": "0.8.0",
-  "sha256": "b8cf8c66affafb9eae0d577a7bb46fffca828a5ed7fa88da4b246f5c88c181fe",
-  "bytes": 2596511,
+  "versionCode": 9,
+  "versionName": "0.9.0",
+  "sha256": "112080f805ecd8b8b02707624dfd3b08b6dc7544aa49084999676efeb0b022cb",
+  "bytes": 6034188,
   "changes": [
-    "Cada ejercicio de una rutina va en su propio bloque, numerado y con la nota aparte.",
-    "Un botón en Ajustes busca e instala las versiones nuevas.",
-    "«Glúteo y cadera» ya se lee entero en las series por músculo."
+    "Toca un ejercicio para ver su ficha: imagen en grande, músculos, gráfica, récords, historial y cómo se hace.",
+    "En Ajustes puedes cargar todos tus GIF de una vez, también en un ZIP. Se quedan solo en tu móvil.",
+    "Si el dibujo que trae Ferro no es de tu máquina, se puede quitar desde la ficha."
   ]
 }
