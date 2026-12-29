@@ -1,0 +1,11 @@
+{
+  "versionCode": 8,
+  "versionName": "0.8.0",
+  "sha256": "b8cf8c66affafb9eae0d577a7bb46fffca828a5ed7fa88da4b246f5c88c181fe",
+  "bytes": 2596511,
+  "changes": [
+    "Cada ejercicio de una rutina va en su propio bloque, numerado y con la nota aparte.",
+    "Un botón en Ajustes busca e instala las versiones nuevas.",
+    "«Glúteo y cadera» ya se lee entero en las series por músculo."
+  ]
+}
