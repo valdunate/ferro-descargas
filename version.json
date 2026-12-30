@@ -1,11 +1,10 @@
 {
-  "versionCode": 9,
-  "versionName": "0.9.0",
-  "sha256": "112080f805ecd8b8b02707624dfd3b08b6dc7544aa49084999676efeb0b022cb",
+  "versionCode": 10,
+  "versionName": "0.9.1",
+  "sha256": "56048349285c33b5cdbe6a6c87a55a95a8836ca72b6572868fa8792ce0d459c2",
   "bytes": 6034188,
   "changes": [
-    "Toca un ejercicio para ver su ficha: imagen en grande, músculos, gráfica, récords, historial y cómo se hace.",
-    "En Ajustes puedes cargar todos tus GIF de una vez, también en un ZIP. Se quedan solo en tu móvil.",
-    "Si el dibujo que trae Ferro no es de tu máquina, se puede quitar desde la ficha."
+    "El día de hoy destaca en los calendarios, dentro de un recuadro.",
+    "Los días de otro mes salen apagados, para distinguirlos de los del mes que estás viendo."
   ]
 }
