@@ -1,10 +1,10 @@
 {
-  "versionCode": 10,
-  "versionName": "0.9.1",
-  "sha256": "56048349285c33b5cdbe6a6c87a55a95a8836ca72b6572868fa8792ce0d459c2",
+  "versionCode": 11,
+  "versionName": "0.9.2",
+  "sha256": "1a71c3c38d3a91d4b80be21193f35ca9dacd43d449be45e92bc2c3fa376b64b3",
   "bytes": 6034188,
   "changes": [
-    "El día de hoy destaca en los calendarios, dentro de un recuadro.",
-    "Los días de otro mes salen apagados, para distinguirlos de los del mes que estás viendo."
+    "Hoy enseña cuántos entrenos llevas de los 4 de la semana y cuántas semanas seguidas los has cumplido. La semana en curso nunca rompe la racha.",
+    "Debajo de tu peso, una línea con la media de cada semana en las últimas ocho. Sale en verde si subes al ritmo de tu objetivo."
   ]
 }
